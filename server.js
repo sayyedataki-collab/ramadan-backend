@@ -6,6 +6,8 @@ import mongoose from "mongoose";
 import cors from "cors";
 import dotenv from "dotenv";
 import dayRoutes from "./routes/day.js";
+import kindnessRoutes from "./routes/kindness.js";
+
 
 
 
@@ -23,6 +25,8 @@ app.use("/api/charity", charityRoutes);
 
 app.use("/api/auth", authRoutes);
 app.use("/api/day", dayRoutes);
+app.use("/api/kindness", kindnessRoutes);
+
 
 
 app.get("/", (req, res) => {
